@@ -1,0 +1,40 @@
+# Dependencies and local tooling
+node_modules/
+.expo/
+.gradle-local/
+.expo-home/
+.npm-cache/
+.sdk57-backup/
+
+# Web and build outputs
+dist/
+web-build/
+dist-web-preview/
+build/
+expo-env.d.ts
+
+# Android generated build files (keep the native project itself)
+android/.gradle/
+android/app/build/
+android/build/
+android/local.properties
+
+# Native signing files and local environment
+*.jks
+*.keystore
+*.p8
+*.p12
+*.key
+*.mobileprovision
+.env*.local
+.env
+server/.env
+
+# Logs and operating system files
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+.DS_Store
+*.pem
+*.tsbuildinfo
+.metro-health-check*

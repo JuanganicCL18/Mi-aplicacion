@@ -1,0 +1,52 @@
+{
+  "expo": {
+    "name": "Sigboy",
+    "slug": "sigboy",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#000000"
+    },
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#000000",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "package": "com.sigboy.app",
+      "permissions": ["POST_NOTIFICATIONS"]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "name": "Sigboy",
+      "shortName": "Sigboy",
+      "description": "Sigboy: agenda y servicios personales"
+    },
+    "plugins": [
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Sigboy necesita acceso a tus fotos para elegir una imagen de perfil."
+        }
+      ],
+      [
+        "expo-notifications",
+        {
+          "color": "#7666D6",
+          "defaultChannel": "agenda"
+        }
+      ],
+      "@react-native-community/datetimepicker",
+      "expo-status-bar"
+    ],
+    "scheme": "sigboy"
+  }
+}
