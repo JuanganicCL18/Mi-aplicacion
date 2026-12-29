@@ -1,0 +1,24 @@
+allprojects {
+  afterEvaluate { project ->
+    def androidExt = project.extensions.findByName("android")
+    if (androidExt != null) {
+      try {
+        androidExt.defaultConfig.externalNativeBuild.cmake.arguments += ["-DCMAKE_TRY_COMPILE_TARGET_TYPE=STATIC_LIBRARY"]
+      } catch (Exception ignored) {}
+    }
+  }
+}
+allprojects {
+  tasks.configureEach { task ->
+    if (task.name.startsWith("configureCMake") || task.name.startsWith("buildCMake")) {
+      task.enabled = false
+    }
+  }
+}
+allprojects {
+  tasks.configureEach { task ->
+    if (task.project.path == ":app" && task.name == "createBundleReleaseJsAndAssets") {
+      task.enabled = false
+    }
+  }
+}
