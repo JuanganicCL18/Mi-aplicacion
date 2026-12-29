@@ -1,0 +1,17 @@
+SIGBOY BRIDGE PARA WINDOWS
+
+1. Extrae la carpeta pc-bridge en la computadora.
+2. Haz doble clic en Iniciar-Sigboy-Bridge.bat.
+3. Se abrirá una página local con la IP y un código de vinculación.
+4. En el celular: Sigboy > Mi PC. Escribe la IP y el código, y toca Conectar PC.
+5. Usa el área táctil para mover el cursor y los botones para hacer clic o desplazarte.
+
+La computadora y el teléfono deben estar conectados a la misma red Wi-Fi.
+Bridge se inicia automáticamente al entrar a Windows. También puedes detenerlo desde el
+Administrador de tareas.
+Si Windows pregunta por el firewall, permite el acceso solo en redes privadas.
+
+El código se muestra solo en la computadora y cambia al reiniciar Bridge. La vinculación
+guardada permanece válida después de reiniciar. El puente usa
+PowerShell de Windows y Node.js. Iniciar-Sigboy-Bridge.bat busca primero el runtime de
+Node de Codex y, si no está, intenta usar Node desde PATH.
